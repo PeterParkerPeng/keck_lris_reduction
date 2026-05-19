@@ -1,0 +1,21 @@
+#python>=3.12
+# Core scientific Python stack
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+matplotlib>=3.7
+
+# Astronomy and archive tools
+astropy>=6.0
+astroquery>=0.4.7
+pyvo>=1.6
+mocpy>=0.15
+ipyaladin>=0.4
+pykoa>=1.7.2
+
+# Spectroscopic reduction
+pypeit=1.17.0
+
+# Notebook environment
+jupyter
+ipykernel
